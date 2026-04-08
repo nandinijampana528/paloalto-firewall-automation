@@ -87,7 +87,7 @@ def get_job_status(host, api_key, job_id, wait=True, interval=10, max_wait=300):
 
         status = root.findtext(".//status")
         progress = root.findtext(".//progress") or "0"
-        result = root.findtext(".//result")
+        result = root.findtext(".//job/r")
 
         logger.info(f"[{host}] Job {job_id}: status={status}, progress={progress}%")
 
