@@ -1,0 +1,19 @@
+# Palo Alto Firewall Automation - Hosts File
+# Format: Management_IP, Label, Model
+# Lines starting with # are ignored
+
+# ── Panorama ──────────────────────────────────────────────────
+10.0.0.1,    Panorama-Primary,    Panorama
+
+# ── Branch Firewalls (VM-100) ─────────────────────────────────
+192.168.1.10, FW-BRANCH-01,       VM-100
+192.168.1.11, FW-BRANCH-02,       VM-100
+192.168.1.12, FW-BRANCH-03,       VM-100
+
+# ── Data Center Firewalls (VM-200) ────────────────────────────
+10.10.1.1,   FW-DC-01,            VM-200
+10.10.1.2,   FW-DC-02,            VM-200
+
+# ── Remote Sites ──────────────────────────────────────────────
+172.16.5.1,  FW-REMOTE-SITE-01,   VM-100
+172.16.6.1,  FW-REMOTE-SITE-02,   VM-100
